@@ -2,6 +2,9 @@
 
 # 🧬 TRL-Bio-Compute | Post-Silikon Dönemi İstihbarat ve Strateji Merkezi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![Technology-Readiness-Level](https://img.shields.io/badge/TRL-Analiz-blueviolet)](https://github.com/bahattinyunus/TRL-Bio-Compute)
 [![Project-Status](https://img.shields.io/badge/Durum-Elit--Stratejik--Analiz-gold)](https://github.com/bahattinyunus/TRL-Bio-Compute)
 [![License: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
